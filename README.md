@@ -1,20 +1,39 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Gulipalli Shanmukeswar
 
-# Run and deploy your AI Studio app
+My personal corner of the internet. Built like a dark, slanted zine — charcoal grain, loud type, coral-red marker doodles, and zero fluff.
 
-This contains everything you need to run your app locally.
+Mechanical Engineering undergrad at **NIT Durgapur**. I build things across CAD, ML, hardware, and the web.
 
-View your app in AI Studio: https://ai.studio/apps/17d253dc-332a-454d-b0d5-1a9e55ed7dcb
+## What's Inside
 
-## Run Locally
+- **About** — who I am and what I'm into
+- **Experience** — BHEL HPVP, CCA NIT Durgapur, BMEP
+- **Projects** — CAD assemblies, robotics, predictive maintenance, supply chain, and web builds (including the [InteractUp redesign](https://interactup-website.vercel.app/))
+- **Skills** — engineering, code, hardware, ERP, and AI tooling
+- **Hackathons** — HP Power Lab 3.0, InteractUp Nexus, BrandStorm, and campus stuff
 
-**Prerequisites:**  Node.js
+Click around — most items open up quick notes.
 
+## Stack
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+React · TypeScript · Tailwind CSS · Vite · Inline SVGs
+
+## Run It
+
+```bash
+npm install
+npm run dev
+```
+
+Build with `npm run build`.
+
+## Find Me
+
+- [GitHub](https://github.com/Eswar-1606)
+- [LinkedIn](https://www.linkedin.com/in/g-shanmuk-eswar-aa8801394/)
+- [InteractUp Website](https://interactup-website.vercel.app/)
+- [seswar2005@gmail.com](mailto:seswar2005@gmail.com)
+
+---
+
+© Gulipalli Shanmukeswar
